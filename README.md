@@ -25,5 +25,3 @@ _______________________________________________________
 All notebooks rely on the following core implementation files:
 - `uncertainty.py`: our method (VIDS)
 - `utils.py`: helper functions
-- `previous_methods.py`: adapted code for DUE, SNGP, DUL
-
