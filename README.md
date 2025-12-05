@@ -1,4 +1,4 @@
-# Quantifying Uncertainty in the Presence of Distribution SHifts
+# Quantifying Uncertainty in the Presence of Distribution Shifts
 
 This repository accompanies the paper
 Quantifying Uncertainty in the Presence of Distribution Shifts https://arxiv.org/abs/2506.18283
