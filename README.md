@@ -6,8 +6,7 @@ Quantifying Uncertainty in the Presence of Distribution Shifts https://arxiv.org
 #### Requirements
 The file `requirements.txt` lists the package requirements. 
 
-For convenience, each experiment presented in the paper is accompanied by a self-contained, executable Colab notebook, running a single repetition of the corresponding setup.
-No installation or setup is needed — open in Colab and click Run all.
+For convenience, each experiment presented in the paper is accompanied by a self-contained notebook, running a single repetition of the corresponding setup.
 _______________________________________________________
 
 ##### Simulations
