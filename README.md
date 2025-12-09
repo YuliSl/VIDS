@@ -17,7 +17,7 @@ _______________________________________________________
 - `CIFAR_C.ipynb`
 - `CELEB_A.ipynb` 
 
-##### Reression Experiments
+##### Regression Experiments
 - `UCI.ipynb` 
 
 ##### Code Files
